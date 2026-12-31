@@ -1,0 +1,10 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: yahoo-gateway-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # ローカルの編集をコンテナに即時反映する（開発用）
+      - ./backend/app:/app/app
